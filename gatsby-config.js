@@ -9,7 +9,7 @@ require("dotenv").config({
 
 module.exports = {
   siteMetadata: {
-    title: "creed Portfolio",
+    title: "Cody Reed",
     description: "A portfolio site built with Gatsby, DatoCMS, and Netlify",
     author: "@creed",
   },

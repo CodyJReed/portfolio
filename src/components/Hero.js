@@ -50,7 +50,7 @@ function Hero({ data }) {
 
           <p className="my-4 text-gray-700 dark:text-gray-300">
             <span className="font-semibold text-red-500">Javascript</span>{" "}
-            plays a central role in shaping the future of commerce, enabling performant, accessibile, and engaging digital experiences.
+            plays a central role in shaping the future of commerce, enabling performant, accessible, and engaging digital experiences.
           </p>
         </article>
         <section className="rounded-full lg:w-80 md:w-40 lg:h-80 md:h-40 shadow-4xl">
