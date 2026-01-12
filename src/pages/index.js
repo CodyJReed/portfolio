@@ -64,7 +64,8 @@ export default function Home({ data }) {
         <SEO title="Home" description="This is our home page" />
         <Hero />
         <Projects />
-        <Blogs blogs={blogs} title="Blogs" />
+        {/* My blogs are not ready yet, or currently not being written */}
+        {/* <Blogs blogs={blogs} title="Blogs" /> */}
       </Layout>
     </div>
   )
